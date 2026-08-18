@@ -1,0 +1,19 @@
+project_id = "majqoqagohicjigmsilu"
+
+[functions.detect-billing-drift]
+verify_jwt = false
+
+[functions.reconcile-billing-finding]
+verify_jwt = true
+
+[functions.preview-session-visibility]
+verify_jwt = true
+
+[functions.report-security-incident]
+verify_jwt = true
+
+[functions.detect-capture-patterns]
+verify_jwt = true
+
+[functions.send-capture-warning-email]
+verify_jwt = true
